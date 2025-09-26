@@ -7,7 +7,9 @@ Imported live fossil data from PaleoBiology Database (PBDB), “rewound” that 
 
 Outputs: image exports and an animation of Earth’s tectonic plates moving in deep time, carrying the fossils with them. This is a working Minimum Viable Product. It is also a solid foundation for layering evolutionary branching, cladistics analysis. 
 
-Two Substack articles have been published. One explains the motivation - answering big questions on evolution. The other one explores a future in which this paleofauna visualisation engine is adopted as a classroom tool to directly teach scientific, critical thinking skills. 
+Two Substack articles have been published. 
+One explains the motivation - [answering big questions on evolution](https://substack.com/@paleofauna/note/p-173087814?r=5cjufh&utm_source=notes-share-action&utm_medium=web)
+The other one explores [A future in which this paleofauna visualisation engine is adopted as a classroom tool to directly teach scientific, critical thinking skills.](https://open.substack.com/pub/paleofauna/p/decoding-earths-history-the-mystery?r=5cjufh&utm_campaign=post&utm_medium=web)
 
 # What is the roadmap? 
 ## Phase III - Evolutionary Branching
