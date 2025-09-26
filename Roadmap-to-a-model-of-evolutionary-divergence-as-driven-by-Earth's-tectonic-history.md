@@ -5,11 +5,15 @@ Loaded a base tectonic model that reconstructs continents and coastlines over a 
 ## Phase II - Fossils
 Imported live fossil data from PaleoBiology Database (PBDB), “rewound” that fossil data from modern-day coordinates to their paleo-positions using the Phase I tectonic model, plotted the reconstructed deep time fossil coordinates on a map. There is vector validation that the fossils have been rotated. 
 
-Outputs: image exports and an animation of Earth’s tectonic plates moving in deep time, carrying the fossils with them. This is a working Minimum Viable Product. It is also a solid foundation for layering evolutionary branching, cladistics analysis. 
+Outputs: image exports and an animation of Earth’s tectonic plates moving in deep time, carrying the fossils with them. 
 
-Two Substack articles have been published. 
-One explains the motivation - [answering big questions on evolution](https://substack.com/@paleofauna/note/p-173087814?r=5cjufh&utm_source=notes-share-action&utm_medium=web)
-The other one explores [A future in which this paleofauna visualisation engine is adopted as a classroom tool to directly teach scientific, critical thinking skills.](https://open.substack.com/pub/paleofauna/p/decoding-earths-history-the-mystery?r=5cjufh&utm_campaign=post&utm_medium=web)
+This is a working Minimum Viable Product. It is also a solid foundation for layering evolutionary branching, cladistics analysis. 
+
+Two Substack articles have been published: 
+
+One explains the motivation - [answering big questions on evolution](https://substack.com/@paleofauna/note/p-173087814?r=5cjufh&utm_source=notes-share-action&utm_medium=web).
+
+The other one explores [a future in which this paleofauna visualisation engine is adopted as a classroom tool to directly teach scientific, critical thinking skills.](https://open.substack.com/pub/paleofauna/p/decoding-earths-history-the-mystery?r=5cjufh&utm_campaign=post&utm_medium=web)
 
 # What is the roadmap? 
 ## Phase III - Evolutionary Branching
